@@ -1,0 +1,237 @@
+=== TABLE 1/12 : STAFF ===
+
+STAFF_ID FULL_NAME                  IC_NO         PHONE_NO      ROLE        GDL_EXPIRY SUPERVISOR                                                                                   
+-------- -------------------------- ------------- ------------- ----------- ---------- ----------                                                                                   
+ST001    Ahmad Faizal bin Ramli     780514065123  019-9124501   Manager                                                                                                             
+ST002    Lim Wei Keong              840922065341  012-9512834   Supervisor             ST001                                                                                        
+ST003    Nurul Huda binti Aziz      861105065612  013-9347120   Supervisor             ST001                                                                                        
+ST004    Siti Aisyah binti Hassan   950318065204  017-9214458   Admin                  ST002                                                                                        
+ST005    Tan Mei Ling               970724065816  016-9482311   Admin                  ST002                                                                                        
+ST006    Kavitha a/p Subramaniam    960211065448  014-9653209   Admin                  ST003                                                                                        
+ST007    Mohd Hafiz bin Ismail      900403065771  019-9801122   Driver      2028-06-30 ST002                                                                                        
+ST008    Wong Jun Hao               920819065335  012-9745510   Driver      2027-11-15 ST002                                                                                        
+ST009    Rajesh a/l Krishnan        910627065909  016-9338045   Driver      2028-03-20 ST002                                                                                        
+ST010    Amirul Hakim bin Yusof     941210065117  013-9116784   Driver      2027-09-10 ST003                                                                                        
+ST011    Lee Chee Seng              890125065623  018-9423098   Driver      2028-01-31 ST003                                                                                        
+ST012    Khairul Nizam bin Omar     880715065489  019-9552217   Driver      2026-10-31 ST003                                                                                        
+
+12 rows selected.
+
+=== TABLE 2/12 : LORRY ===
+
+LORRY_ID PLATE_NO   CAPACITY_LITERS LORRY_STATUS                                                                                                                                    
+-------- ---------- --------------- ------------                                                                                                                                    
+LR01     CBB 4128              5000 Available                                                                                                                                       
+LR02     CBD 7390              5000 Available                                                                                                                                       
+LR03     CBF 2051              8000 Available                                                                                                                                       
+LR04     CBH 8814              8000 Available                                                                                                                                       
+LR05     CBK 3362              6000 On Trip                                                                                                                                         
+LR06     CBM 5904              6000 Available                                                                                                                                       
+LR07     CBP 1147             10000 Available                                                                                                                                       
+LR08     CBR 6720              5000 Maintenance                                                                                                                                     
+
+8 rows selected.
+
+=== TABLE 3/12 : OIL_GRADE ===
+
+GRADE_ID GRADE DESCRIPTION                                CURRENT_BUY_RATE CURRENT_SELL_RATE                                                                                        
+-------- ----- ------------------------------------------ ---------------- -----------------                                                                                        
+G01      A     Clean used synthetic or mineral engine oil              1.8               2.6                                                                                        
+G02      B     Used gearbox and hydraulic oil                          1.3                 2                                                                                        
+G03      C     Mixed or slightly contaminated used oil                 .85               1.4                                                                                        
+
+=== TABLE 4/12 : STORAGE_TANK ===
+
+TANK_ID GRADE_ID MAX_CAPACITY CURRENT_VOLUME                                                                                                                                        
+------- -------- ------------ --------------                                                                                                                                        
+T1      G01              8000           2200                                                                                                                                        
+T2      G01              6000           1050                                                                                                                                        
+T3      G02              5000           1200                                                                                                                                        
+T4      G02              5000           1000                                                                                                                                        
+T5      G03              4000            700                                                                                                                                        
+T6      G03              4000            500                                                                                                                                        
+
+6 rows selected.
+
+=== TABLE 5/12 : WORKSHOP ===
+
+WORKSHOP_ID SHOP_NAME                        SSM_NO         ADDRESS                                                      PIC_PHONE                                                  
+----------- -------------------------------- -------------- ------------------------------------------------------------ ------------                                               
+WS001       Kuantan Jaya Auto Services       201801021455   Lot 14, Jalan Beserah, 25300 Kuantan, Pahang                 09-5662310                                                 
+WS002       Indera Mahkota Motor Works       201903044812   No. 28, IM 8/2, Bandar Indera Mahkota, 25200 Kuantan         09-5738912                                                 
+WS003       Gebeng Heavy Vehicle Workshop    201701019034   Kawasan Perindustrian Gebeng, 26080 Kuantan, Pahang          09-5834120                                                 
+WS004       Semambu Speed Auto Care          202003051129   Lot 72, Kawasan Perindustrian Semambu, 25350 Kuantan         09-5679045                                                 
+WS005       Temerloh Maju Workshop Sdn. Bhd. 201601033781   No. 5, Jalan Ahmad Shah, 28000 Temerloh, Pahang              09-2964418                                                 
+WS006       Pekan Diraja Auto Repair         202103018842   No. 19, Jalan Tengku Arif Bendahara, 26600 Pekan, Pahang     09-4221933                                                 
+WS007       Gambang Highway Service Centre   201901028760   Batu 18, Jalan Gambang, 26300 Kuantan, Pahang                09-5487721                                                 
+WS008       Bentong Highland Auto Garage     201803062214   No. 42, Jalan Loke Yew, 28700 Bentong, Pahang                09-2225619                                                 
+WS009       Mentakab Star Motor Enterprise   202203014590   Lot 9, Jalan Temerloh, 28400 Mentakab, Pahang                09-2773108                                                 
+WS010       Beserah Coastal Auto Sdn. Bhd.   201701041203   No. 63, Jalan Kuantan-Kemaman, 26100 Beserah, Pahang         09-5448215                                                 
+WS011       Raub Valley Mechanical Works     202003039901   No. 11, Jalan Tun Razak, 27600 Raub, Pahang                  09-3554022                                                 
+WS012       Jerantut Putra Auto Clinic       202103027651   No. 8, Jalan Inderapura, 27000 Jerantut, Pahang              09-2663890                                                 
+
+12 rows selected.
+
+=== TABLE 6/12 : BUYER ===
+
+BUYER_ID COMPANY_NAME                           DOE_LICENSE_NO     PHONE_NO      ADDRESS                                                      CREDIT_TERM_DAYS                      
+-------- -------------------------------------- ------------------ ------------- ------------------------------------------------------------ ----------------                      
+BY01     EcoLube Refining Sdn. Bhd.             DOE-PHG-2024-0011  09-5831100    Lot 45, Gebeng Industrial Estate, 26080 Kuantan, Pahang                    30                      
+BY02     Pahang Green Petrochem Sdn. Bhd.       DOE-PHG-2024-0024  09-5839022    Plot 12, Kuantan Port Industrial Zone, 26080 Kuantan                       14                      
+BY03     Pantai Timur Oil Recovery Sdn. Bhd.    DOE-TRG-2023-0089  09-8594411    Kawasan Perindustrian Telok Kalong, 24007 Kemaman                          30                      
+BY04     Gebeng Industrial Recycling Sdn. Bhd.  DOE-PHG-2025-0042  09-5836745    Lot 88, Jalan Gebeng 2/6, 26080 Kuantan, Pahang                            14                      
+BY05     Nusantara Re-Refinery Sdn. Bhd.        DOE-SLG-2024-0108  03-31762280   Lot 21, Pulau Indah Industrial Park, 42920 Port Klang                      30                      
+BY06     Kuantan BioFuel Resources Sdn. Bhd.    DOE-PHG-2025-0055  09-5682190    Lot 30, Semambu Industrial Park, 25350 Kuantan, Pahang                     14                      
+
+6 rows selected.
+
+=== TABLE 7/12 : COLLECTION_TRIP ===
+
+TRIP_ID  DRIVER_ID LORRY_ID TRIP_DATE  CASH_FLOAT_GIVEN TRIP_STATUS                                                                                                                 
+-------- --------- -------- ---------- ---------------- ------------                                                                                                                
+TR0001   ST007     LR01     2026-10-05             3000 Completed                                                                                                                   
+TR0002   ST008     LR02     2026-10-12             2500 Completed                                                                                                                   
+TR0003   ST012     LR03     2026-10-20             3500 Completed                                                                                                                   
+TR0004   ST009     LR04     2026-11-04             4000 Completed                                                                                                                   
+TR0005   ST010     LR01     2026-11-11             3500 Completed                                                                                                                   
+TR0006   ST011     LR07     2026-11-19             4500 Completed                                                                                                                   
+TR0007   ST007     LR03     2026-12-03             4000 Completed                                                                                                                   
+TR0008   ST008     LR04     2026-12-10             5000 Completed                                                                                                                   
+TR0009   ST009     LR05     2026-12-18             3000 In Progress                                                                                                                 
+TR0010   ST010     LR06     2026-12-19             2500 Scheduled                                                                                                                   
+
+10 rows selected.
+
+=== TABLE 8/12 : COLLECTION_REQUEST ===
+
+REQUEST_ID WORKSHOP_ID LOGGED_BY TRIP_ID  REQUEST_DA REQUEST_STATUS                                                                                                                 
+---------- ----------- --------- -------- ---------- --------------                                                                                                                 
+RQ0001     WS001       ST004     TR0001   2026-10-03 Completed                                                                                                                      
+RQ0002     WS002       ST004     TR0001   2026-10-04 Completed                                                                                                                      
+RQ0003     WS003       ST005     TR0002   2026-10-10 Completed                                                                                                                      
+RQ0004     WS004       ST005     TR0002   2026-10-11 Completed                                                                                                                      
+RQ0005     WS005       ST006     TR0003   2026-10-18 Completed                                                                                                                      
+RQ0006     WS006       ST006     TR0003   2026-10-19 Completed                                                                                                                      
+RQ0007     WS001       ST004     TR0004   2026-11-02 Completed                                                                                                                      
+RQ0008     WS007       ST005     TR0004   2026-11-03 Completed                                                                                                                      
+RQ0009     WS008       ST004     TR0005   2026-11-09 Completed                                                                                                                      
+RQ0010     WS009       ST006     TR0005   2026-11-10 Completed                                                                                                                      
+RQ0011     WS003       ST005     TR0006   2026-11-17 Completed                                                                                                                      
+RQ0012     WS010       ST006     TR0006   2026-11-18 Completed                                                                                                                      
+RQ0013     WS002       ST004     TR0007   2026-12-01 Completed                                                                                                                      
+RQ0014     WS011       ST005     TR0007   2026-12-02 Completed                                                                                                                      
+RQ0015     WS012       ST006     TR0007   2026-12-02 Cancelled                                                                                                                      
+RQ0016     WS001       ST004     TR0008   2026-12-08 Completed                                                                                                                      
+RQ0017     WS005       ST005     TR0008   2026-12-09 Completed                                                                                                                      
+RQ0018     WS004       ST004     TR0009   2026-12-17 Completed                                                                                                                      
+RQ0019     WS006       ST005     TR0009   2026-12-17 Assigned                                                                                                                       
+RQ0020     WS012       ST006     TR0010   2026-12-18 Assigned                                                                                                                       
+RQ0021     WS007       ST004              2026-12-18 Pending                                                                                                                        
+RQ0022     WS008       ST005              2026-12-18 Pending                                                                                                                        
+
+22 rows selected.
+
+=== TABLE 9/12 : COLLECTION_VOUCHER ===
+
+VOUCHER_ID REQUEST_ID COLLECTION PAYMEN PAYMENT_REF                                                                                                                                 
+---------- ---------- ---------- ------ --------------------                                                                                                                        
+CV0001     RQ0001     2026-10-05 Cash                                                                                                                                               
+CV0002     RQ0002     2026-10-05 Cash                                                                                                                                               
+CV0003     RQ0003     2026-10-12 QR     DNQR-20261012-1041                                                                                                                          
+CV0004     RQ0004     2026-10-12 Cash                                                                                                                                               
+CV0005     RQ0005     2026-10-20 Cash                                                                                                                                               
+CV0006     RQ0006     2026-10-20 QR     DNQR-20261020-3319                                                                                                                          
+CV0007     RQ0007     2026-11-04 Cash                                                                                                                                               
+CV0008     RQ0008     2026-11-04 QR     DNQR-20261104-5520                                                                                                                          
+CV0009     RQ0009     2026-11-11 Cash                                                                                                                                               
+CV0010     RQ0010     2026-11-11 Cash                                                                                                                                               
+CV0011     RQ0011     2026-11-19 QR     DNQR-20261119-7192                                                                                                                          
+CV0012     RQ0012     2026-11-19 Cash                                                                                                                                               
+CV0013     RQ0013     2026-12-03 Cash                                                                                                                                               
+CV0014     RQ0014     2026-12-03 QR     DNQR-20261203-9044                                                                                                                          
+CV0015     RQ0016     2026-12-10 QR     DNQR-20261210-4412                                                                                                                          
+CV0016     RQ0017     2026-12-10 Cash                                                                                                                                               
+CV0017     RQ0018     2026-12-18 Cash                                                                                                                                               
+
+17 rows selected.
+
+=== TABLE 10/12 : VOUCHER_ITEM ===
+
+VOUCHER_ID GRADE_ID TANK_ID VOLUME_LITERS UNIT_BUY_PRICE                                                                                                                            
+---------- -------- ------- ------------- --------------                                                                                                                            
+CV0001     G01      T1                800            1.7                                                                                                                            
+CV0001     G02      T3                400           1.25                                                                                                                            
+CV0002     G01      T1                500            1.7                                                                                                                            
+CV0003     G01      T2               1200            1.7                                                                                                                            
+CV0003     G03      T5                600             .8                                                                                                                            
+CV0004     G02      T3                900           1.25                                                                                                                            
+CV0004     G03      T5                500             .8                                                                                                                            
+CV0005     G01      T1               1100            1.7                                                                                                                            
+CV0005     G02      T4                700           1.25                                                                                                                            
+CV0006     G01      T2                950            1.7                                                                                                                            
+CV0006     G03      T6                800             .8                                                                                                                            
+CV0007     G01      T1               1400            1.8                                                                                                                            
+CV0007     G02      T3                600            1.3                                                                                                                            
+CV0008     G01      T2               1100            1.8                                                                                                                            
+CV0008     G03      T5                900            .85                                                                                                                            
+CV0009     G01      T1               1000            1.8                                                                                                                            
+CV0009     G03      T6                700            .85                                                                                                                            
+CV0010     G02      T4                800            1.3                                                                                                                            
+CV0011     G01      T1               1800            1.8                                                                                                                            
+CV0011     G02      T3               1000            1.3                                                                                                                            
+CV0012     G01      T2               1300            1.8                                                                                                                            
+CV0012     G02      T4                900            1.3                                                                                                                            
+CV0012     G03      T5                600            .85                                                                                                                            
+CV0013     G01      T1               1600            1.8                                                                                                                            
+CV0013     G03      T5                800            .85                                                                                                                            
+CV0014     G02      T3                950            1.3                                                                                                                            
+CV0014     G03      T6                650            .85                                                                                                                            
+CV0015     G01      T1               2200            1.8                                                                                                                            
+CV0015     G02      T4               1100            1.3                                                                                                                            
+CV0016     G01      T2               1900            1.8                                                                                                                            
+CV0016     G02      T3                850            1.3                                                                                                                            
+CV0017     G01      T1                600            1.8                                                                                                                            
+CV0017     G02      T3                300            1.3                                                                                                                            
+
+33 rows selected.
+
+=== TABLE 11/12 : SALES_INVOICE ===
+
+INVOICE_ID BUYER_ID STAFF_ID INVOICE_DA DUE_DATE   AMOUNT_PAID PAYMENT_STATUS                                                                                                       
+---------- -------- -------- ---------- ---------- ----------- ---------------                                                                                                      
+SI0001     BY01     ST004    2026-10-24 2026-11-23        6950 Paid                                                                                                                 
+SI0002     BY02     ST005    2026-10-28 2026-11-11        6525 Paid                                                                                                                 
+SI0003     BY03     ST004    2026-11-15 2026-12-15        9560 Paid                                                                                                                 
+SI0004     BY04     ST006    2026-11-22 2026-12-06        7540 Paid                                                                                                                 
+SI0005     BY05     ST005    2026-11-27 2026-12-27        1500 Partially Paid                                                                                                       
+SI0006     BY06     ST004    2026-12-08 2026-12-22        4000 Partially Paid                                                                                                       
+SI0007     BY01     ST006    2026-12-14 2027-01-13           0 Unpaid                                                                                                               
+SI0008     BY02     ST005    2026-12-16 2026-12-30           0 Unpaid                                                                                                               
+
+8 rows selected.
+
+=== TABLE 12/12 : SALES_ITEM ===
+
+INVOICE_ID TANK_ID SOLD_LITERS UNIT_SELL_PRICE                                                                                                                                      
+---------- ------- ----------- ---------------                                                                                                                                      
+SI0001     T1             2000             2.5                                                                                                                                      
+SI0001     T3             1000            1.95                                                                                                                                      
+SI0002     T2             1800             2.5                                                                                                                                      
+SI0002     T5              900            1.35                                                                                                                                      
+SI0002     T6              600            1.35                                                                                                                                      
+SI0003     T1             2600             2.6                                                                                                                                      
+SI0003     T4             1400               2                                                                                                                                      
+SI0004     T2             1900             2.6                                                                                                                                      
+SI0004     T3             1300               2                                                                                                                                      
+SI0005     T5             1100             1.4                                                                                                                                      
+SI0005     T6              600             1.4                                                                                                                                      
+SI0006     T1             2400             2.6                                                                                                                                      
+SI0006     T3             1200               2                                                                                                                                      
+SI0007     T2             1700             2.6                                                                                                                                      
+SI0007     T4             1100               2                                                                                                                                      
+SI0008     T1             1200             2.6                                                                                                                                      
+SI0008     T5              700             1.4                                                                                                                                      
+SI0008     T6              450             1.4                                                                                                                                      
+
+18 rows selected.
+

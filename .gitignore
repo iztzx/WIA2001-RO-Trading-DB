@@ -1,0 +1,21 @@
+# Local Oracle 11g XE installers (exceeds GitHub 100 MB limit)
+installers/
+*.zip
+*.exe
+*.msi
+
+# Large media files (use Google Drive for interview & demo video)
+*.mp4
+*.mov
+*.mkv
+
+# Office / OS temporary files
+~$*
+*.tmp
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# SQL*Plus / Oracle Developer temp logs
+*.trc
+*.trm

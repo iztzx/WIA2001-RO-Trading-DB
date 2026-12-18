@@ -1,0 +1,539 @@
+=== 1. Seeding STAFF (1 Manager, 2 Supervisors, 3 Admins, 6 Drivers) ===
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+=== 2. Seeding LORRY (8 Pahang Collection Lorries, 1 in Maintenance) ===
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+=== 3. Seeding OIL_GRADE (Grades A, B, C with Current Buy/Sell Rates) ===
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+=== 4. Seeding STORAGE_TANK (6 Grade-Dedicated Tanks, starting at 0 L) ===
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+=== 5. Seeding WORKSHOP (12 Registered Partner Workshops across Pahang) ===
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+=== 6. Seeding BUYER (6 DOE-Licensed Recycling Plants) ===
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+=== 7. Seeding October 2026 Trips, Requests, Vouchers & Sales ===
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+3 rows updated.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row updated.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row updated.
+
+=== 8. Seeding November 2026 Trips, Requests, Vouchers & Sales ===
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+3 rows updated.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row updated.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row updated.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row updated.
+
+=== 9. Seeding December 2026 Trips, Requests, Vouchers & Sales ===
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+2 rows updated.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row updated.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row updated.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+Commit complete.
+
+=== Verifying Row Counts Across All 12 Tables ===
+
+TABLE_NAME          ROW_COUNT                                                                                                                                                       
+------------------ ----------                                                                                                                                                       
+STAFF                      12                                                                                                                                                       
+LORRY                       8                                                                                                                                                       
+OIL_GRADE                   3                                                                                                                                                       
+STORAGE_TANK                6                                                                                                                                                       
+WORKSHOP                   12                                                                                                                                                       
+BUYER                       6                                                                                                                                                       
+COLLECTION_TRIP            10                                                                                                                                                       
+COLLECTION_REQUEST         22                                                                                                                                                       
+COLLECTION_VOUCHER         17                                                                                                                                                       
+VOUCHER_ITEM               33                                                                                                                                                       
+SALES_INVOICE               8                                                                                                                                                       
+SALES_ITEM                 18                                                                                                                                                       
+
+12 rows selected.
+
+=== Verifying Auto-Reconciled Tank Stock ===
+
+TANK GRAD G DESCRIPTION                                                                                          CURRENT_VOLUME MAX_CAPACITY   FILL_PCT                             
+---- ---- - ---------------------------------------------------------------------------------------------------- -------------- ------------ ----------                             
+T1   G01  A Clean used synthetic or mineral engine oil                                                                     2200         8000       27.5                             
+T2   G01  A Clean used synthetic or mineral engine oil                                                                     1050         6000       17.5                             
+T3   G02  B Used gearbox and hydraulic oil                                                                                 1200         5000         24                             
+T4   G02  B Used gearbox and hydraulic oil                                                                                 1000         5000         20                             
+T5   G03  C Mixed or slightly contaminated used oil                                                                         700         4000       17.5                             
+T6   G03  C Mixed or slightly contaminated used oil                                                                         500         4000       12.5                             
+
+6 rows selected.
+

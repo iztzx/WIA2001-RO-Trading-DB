@@ -1,0 +1,82 @@
+
+Savepoint created.
+
+================================================================================                                                                                                    
+RO TRADING SDN. BHD. - ORACLE 11g XE SYSTEM VERIFICATION SUITE (T01 - T16)                                                                                                          
+================================================================================                                                                                                    
+[PASS] T01 - Inbound Voucher + Trip Completion Auto-Unload (BR10 & BR17)                                                                                                            
+RQ0019 -> Completed; Tank T1 increased from 2200 L to 3200 L (+1000 L).                                                                                                             
+[PASS] T02 - Invoice Auto Due_Date (+14d) & Auto Tank Deduction (BR17 & BR21)                                                                                                       
+SI0009 Due_Date=2027-01-01; Tank T1 deducted from 2200 L to 1700 L.                                                                                                                 
+[PASS] T03 - Payment_Status Auto-Sync: Unpaid -> Partially Paid -> Paid (BR22)                                                                                                      
+[PASS] T04 - Exact Inventory Reconciliation Across All 6 Storage Tanks (0 discrepancies)                                                                                            
+[PASS] T05 - Duplicate Staff IC_No rejected (BR2 / UK_STAFF_IC)                                                                                                                     
+Rejected as expected: ORA-00001: unique constraint (RO_TRADING.UK_STAFF_IC) violated                                                                                                
+[PASS] T06a - Second Operations Manager rejected (BR1 / UQ_STAFF_SINGLE_MANAGER)                                                                                                    
+Rejected as expected: ORA-00001: unique constraint (RO_TRADING.UQ_STAFF_SINGLE_MANAGER) violated                                                                                    
+[PASS] T06b - Non-manager without Supervisor_ID rejected (BR1 / CK_STAFF_SUPERVISOR)                                                                                                
+Rejected as expected: ORA-02290: check constraint (RO_TRADING.CK_STAFF_SUPERVISOR) violated                                                                                         
+[PASS] T07 - Driver without GDL_Expiry_Date rejected (Section 5.4 / CK_STAFF_DRIVER_GDL)                                                                                            
+Rejected as expected: ORA-02290: check constraint (RO_TRADING.CK_STAFF_DRIVER_GDL) violated                                                                                         
+[PASS] T08 - Sell rate <= Buy rate rejected (BR14 / CK_GRADE_MARGIN)                                                                                                                
+Rejected as expected: ORA-02290: check constraint (RO_TRADING.CK_GRADE_MARGIN) violated                                                                                             
+[PASS] T09a - Pending request linked to a Trip_ID rejected (BR9 / CK_REQ_TRIP_RULE)                                                                                                 
+Rejected as expected: ORA-02290: check constraint (RO_TRADING.CK_REQ_TRIP_RULE) violated                                                                                            
+[PASS] T09b - QR voucher without Payment_Ref rejected (BR12 / CK_VCH_QR_REF)                                                                                                        
+Rejected as expected: ORA-02290: check constraint (RO_TRADING.CK_VCH_QR_REF) violated                                                                                               
+[PASS] T10 - Deleting parent WORKSHOP with requests rejected (Referential Integrity / FK)                                                                                           
+Rejected as expected: ORA-02292: integrity constraint (RO_TRADING.FK_REQ_WORKSHOP) violated - child record found                                                                    
+[PASS] T11a - Dispatching driver ST012 with expired GDL rejected (BR4 / TRG_TRIP_VALIDATE)                                                                                          
+Rejected as expected: ORA-20002: BR4 Violation: Driver ST012 GDL expired on 2026-10-31 (before trip date).
+ORA-06512: at "RO_TRADING.TRG_TRIP_VALIDATE", line 18
+ORA-04088: error   
+during execution of trigger 'RO_TRADING.TRG_TRIP_VALIDATE'                                                                                                                          
+[PASS] T11b - Dispatching Maintenance lorry LR08 rejected (BR4 / TRG_TRIP_VALIDATE)                                                                                                 
+Rejected as expected: ORA-20003: BR4 Violation: Lorry LR08 is in Maintenance and cannot be dispatched.
+ORA-06512: at "RO_TRADING.TRG_TRIP_VALIDATE", line 31
+ORA-04088: error during
+execution of trigger 'RO_TRADING.TRG_TRIP_VALIDATE'                                                                                                                                 
+[PASS] T12a - Non-Admin (Driver ST007) logging request rejected (BR8 / TRG_REQ_ADMIN_CHECK)                                                                                         
+Rejected as expected: ORA-20005: BR8 Violation: Staff ST007 has role Driver (must be Admin).
+ORA-06512: at "RO_TRADING.TRG_REQ_ADMIN_CHECK", line 10
+ORA-04088: error during        
+execution of trigger 'RO_TRADING.TRG_REQ_ADMIN_CHECK'                                                                                                                               
+[PASS] T12b - Non-Admin (Driver ST007) issuing invoice rejected (BR19 / TRG_INV_ADMIN_AND_DUE)                                                                                      
+Rejected as expected: ORA-20009: BR19 Violation: Staff ST007 has role Driver (must be Admin).
+ORA-06512: at "RO_TRADING.TRG_INV_ADMIN_AND_DUE", line 13
+ORA-04088: error during     
+execution of trigger 'RO_TRADING.TRG_INV_ADMIN_AND_DUE'                                                                                                                             
+[PASS] T13 - Voucher on Pending request RQ0021 rejected (BR10 / TRG_VCH_REQ_SYNC)                                                                                                   
+Rejected as expected: ORA-20006: BR10 Violation: Request RQ0021 is Pending (must be Assigned before issuing a voucher).
+ORA-06512: at "RO_TRADING.TRG_VCH_REQ_SYNC", line           
+10
+ORA-04088: error during execution of trigger 'RO_TRADING.TRG_VCH_REQ_SYNC'                                                                                                       
+[PASS] T14 - Grade mismatch (G03 into Grade A tank T1) rejected (BR16 / TRG_VI_GRADE_AND_FLOAT)                                                                                     
+Rejected as expected: ORA-20007: BR16 Violation: Tank T1 holds grade G01, cannot receive grade G03.
+ORA-06512: at "RO_TRADING.TRG_VI_GRADE_AND_FLOAT", line 16
+ORA-04088: error     
+during execution of trigger 'RO_TRADING.TRG_VI_GRADE_AND_FLOAT'                                                                                                                     
+[PASS] T15 - Cash payout exceeding Cash_Float_Given rejected (BR13 / TRG_VI_GRADE_AND_FLOAT)                                                                                        
+Rejected as expected: ORA-20008: BR13 Violation: Total cash payouts (RM 3,170.00) on trip TR0009 exceed Cash_Float_Given (RM 3,000.00).
+ORA-06512: at                               
+"RO_TRADING.TRG_VI_GRADE_AND_FLOAT", line 49
+ORA-04088: error during execution of trigger 'RO_TRADING.TRG_VI_GRADE_AND_FLOAT'                                                       
+[PASS] T16a - Overselling tank T6 stock (9999 L > 500 L) rejected (BR17 / TRG_SI_STOCK_AND_STATUS)                                                                                  
+Rejected as expected: ORA-20012: BR17 Violation: Sold_Liters (9999 L) exceeds available stock (500 L) in tank T6.
+ORA-06512: at "RO_TRADING.TRG_SI_STOCK_AND_STATUS", line          
+16
+ORA-04088: error during execution of trigger 'RO_TRADING.TRG_SI_STOCK_AND_STATUS'                                                                                                
+[PASS] T16b - Overpayment on SI0007 (RM 99999 > RM 6620) rejected (BR22 / TRG_INV_ADMIN_AND_DUE)                                                                                    
+Rejected as expected: ORA-20011: BR22 Violation: Amount_Paid (RM 99,999.00) exceeds invoice total (RM 6,620.00).
+ORA-06512: at "RO_TRADING.TRG_INV_ADMIN_AND_DUE", line             
+40
+ORA-04088: error during execution of trigger 'RO_TRADING.TRG_INV_ADMIN_AND_DUE'                                                                                                  
+================================================================================                                                                                                    
+VERIFICATION SUMMARY: 21 PASSED, 0 FAILED                                                                                                                                           
+================================================================================                                                                                                    
+
+PL/SQL procedure successfully completed.
+
+
+Rollback complete.
+

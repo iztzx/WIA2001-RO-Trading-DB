@@ -1,0 +1,171 @@
+=== Dropping Reporting Views (if any) ===
+Dropped view  : VW_TRIP_CASH_FLOAT                                                                                                                                                  
+Dropped view  : VW_TANK_FILL_STATUS                                                                                                                                                 
+Dropped view  : VW_INVOICE_SUMMARY                                                                                                                                                  
+Dropped view  : VW_VOUCHER_SUMMARY                                                                                                                                                  
+
+PL/SQL procedure successfully completed.
+
+=== Dropping All 12 Tables in Reverse Foreign-Key Dependency Order ===
+Dropped table : SALES_ITEM                                                                                                                                                          
+Dropped table : SALES_INVOICE                                                                                                                                                       
+Dropped table : VOUCHER_ITEM                                                                                                                                                        
+Dropped table : COLLECTION_VOUCHER                                                                                                                                                  
+Dropped table : COLLECTION_REQUEST                                                                                                                                                  
+Dropped table : COLLECTION_TRIP                                                                                                                                                     
+Dropped table : STORAGE_TANK                                                                                                                                                        
+Dropped table : OIL_GRADE                                                                                                                                                           
+Dropped table : BUYER                                                                                                                                                               
+Dropped table : WORKSHOP                                                                                                                                                            
+Dropped table : LORRY                                                                                                                                                               
+Dropped table : STAFF                                                                                                                                                               
+
+PL/SQL procedure successfully completed.
+
+=== Verifying Schema Is Clean ===
+
+no rows selected
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+=== Verifying All 12 Created Tables ===
+
+TABLE_NAME                     STATUS                                                                                                                                               
+------------------------------ --------                                                                                                                                             
+BUYER                          VALID                                                                                                                                                
+COLLECTION_REQUEST             VALID                                                                                                                                                
+COLLECTION_TRIP                VALID                                                                                                                                                
+COLLECTION_VOUCHER             VALID                                                                                                                                                
+LORRY                          VALID                                                                                                                                                
+OIL_GRADE                      VALID                                                                                                                                                
+SALES_INVOICE                  VALID                                                                                                                                                
+SALES_ITEM                     VALID                                                                                                                                                
+STAFF                          VALID                                                                                                                                                
+STORAGE_TANK                   VALID                                                                                                                                                
+VOUCHER_ITEM                   VALID                                                                                                                                                
+WORKSHOP                       VALID                                                                                                                                                
+
+12 rows selected.
+
+
+Table altered.
+
+
+Table altered.
+
+
+Table altered.
+
+
+Table altered.
+
+
+Index created.
+
+
+Index created.
+
+
+Index created.
+
+
+Index created.
+
+
+Index created.
+
+
+Index created.
+
+
+Index created.
+
+
+Trigger created.
+
+
+Trigger created.
+
+
+Trigger created.
+
+
+Trigger created.
+
+
+Trigger created.
+
+
+Trigger created.
+
+
+Trigger created.
+
+
+View created.
+
+
+View created.
+
+
+View created.
+
+
+View created.
+
+=== Verifying Triggers, Constraints, Indexes & Views ===
+
+TRIGGER_NAME                   TABLE_NAME                     STATUS                                                                                                                
+------------------------------ ------------------------------ --------                                                                                                              
+TRG_REQ_ADMIN_CHECK            COLLECTION_REQUEST             ENABLED                                                                                                               
+TRG_TRIP_COMPLETE_UNLOAD       COLLECTION_TRIP                ENABLED                                                                                                               
+TRG_TRIP_VALIDATE              COLLECTION_TRIP                ENABLED                                                                                                               
+TRG_VCH_REQ_SYNC               COLLECTION_VOUCHER             ENABLED                                                                                                               
+TRG_INV_ADMIN_AND_DUE          SALES_INVOICE                  ENABLED                                                                                                               
+TRG_SI_STOCK_AND_STATUS        SALES_ITEM                     ENABLED                                                                                                               
+TRG_VI_GRADE_AND_FLOAT         VOUCHER_ITEM                   ENABLED                                                                                                               
+
+7 rows selected.
+
+
+OBJECT_TYPE         STATUS         CNT                                                                                                                                              
+------------------- ------- ----------                                                                                                                                              
+INDEX               VALID           25                                                                                                                                              
+TABLE               VALID           12                                                                                                                                              
+TRIGGER             VALID            7                                                                                                                                              
+VIEW                VALID            4                                                                                                                                              
+

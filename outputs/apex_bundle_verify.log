@@ -1,0 +1,1170 @@
+Dropped view  : VW_TRIP_CASH_FLOAT                                                                                                                                                  
+Dropped view  : VW_TANK_FILL_STATUS                                                                                                                                                 
+Dropped view  : VW_INVOICE_SUMMARY                                                                                                                                                  
+Dropped view  : VW_VOUCHER_SUMMARY                                                                                                                                                  
+
+PL/SQL procedure successfully completed.
+
+Dropped table : SALES_ITEM                                                                                                                                                          
+Dropped table : SALES_INVOICE                                                                                                                                                       
+Dropped table : VOUCHER_ITEM                                                                                                                                                        
+Dropped table : COLLECTION_VOUCHER                                                                                                                                                  
+Dropped table : COLLECTION_REQUEST                                                                                                                                                  
+Dropped table : COLLECTION_TRIP                                                                                                                                                     
+Dropped table : STORAGE_TANK                                                                                                                                                        
+Dropped table : OIL_GRADE                                                                                                                                                           
+Dropped table : BUYER                                                                                                                                                               
+Dropped table : WORKSHOP                                                                                                                                                            
+Dropped table : LORRY                                                                                                                                                               
+Dropped table : STAFF                                                                                                                                                               
+
+PL/SQL procedure successfully completed.
+
+
+no rows selected
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+TABLE_NAME                     STATUS                                                                                                                                               
+------------------------------ --------                                                                                                                                             
+BUYER                          VALID                                                                                                                                                
+COLLECTION_REQUEST             VALID                                                                                                                                                
+COLLECTION_TRIP                VALID                                                                                                                                                
+COLLECTION_VOUCHER             VALID                                                                                                                                                
+LORRY                          VALID                                                                                                                                                
+OIL_GRADE                      VALID                                                                                                                                                
+SALES_INVOICE                  VALID                                                                                                                                                
+SALES_ITEM                     VALID                                                                                                                                                
+STAFF                          VALID                                                                                                                                                
+STORAGE_TANK                   VALID                                                                                                                                                
+VOUCHER_ITEM                   VALID                                                                                                                                                
+WORKSHOP                       VALID                                                                                                                                                
+
+12 rows selected.
+
+
+Table altered.
+
+
+Table altered.
+
+
+Table altered.
+
+
+Table altered.
+
+
+Index created.
+
+
+Index created.
+
+
+Index created.
+
+
+Index created.
+
+
+Index created.
+
+
+Index created.
+
+
+Index created.
+
+
+Trigger created.
+
+
+Trigger created.
+
+
+Trigger created.
+
+
+Trigger created.
+
+
+Trigger created.
+
+
+Trigger created.
+
+
+Trigger created.
+
+
+View created.
+
+
+View created.
+
+
+View created.
+
+
+View created.
+
+
+TRIGGER_NAME                   TABLE_NAME                     STATUS                                                                                                                
+------------------------------ ------------------------------ --------                                                                                                              
+TRG_REQ_ADMIN_CHECK            COLLECTION_REQUEST             ENABLED                                                                                                               
+TRG_TRIP_COMPLETE_UNLOAD       COLLECTION_TRIP                ENABLED                                                                                                               
+TRG_TRIP_VALIDATE              COLLECTION_TRIP                ENABLED                                                                                                               
+TRG_VCH_REQ_SYNC               COLLECTION_VOUCHER             ENABLED                                                                                                               
+TRG_INV_ADMIN_AND_DUE          SALES_INVOICE                  ENABLED                                                                                                               
+TRG_SI_STOCK_AND_STATUS        SALES_ITEM                     ENABLED                                                                                                               
+TRG_VI_GRADE_AND_FLOAT         VOUCHER_ITEM                   ENABLED                                                                                                               
+
+7 rows selected.
+
+
+OBJECT_TYPE         STATUS         CNT                                                                                                                                              
+------------------- ------- ----------                                                                                                                                              
+INDEX               VALID           25                                                                                                                                              
+TABLE               VALID           12                                                                                                                                              
+TRIGGER             VALID            7                                                                                                                                              
+VIEW                VALID            4                                                                                                                                              
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+3 rows updated.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row updated.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row updated.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+3 rows updated.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row updated.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row updated.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row updated.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+2 rows updated.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row updated.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row updated.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+Commit complete.
+
+
+TABLE_NAME          ROW_COUNT                                                                                                                                                       
+------------------ ----------                                                                                                                                                       
+STAFF                      12                                                                                                                                                       
+LORRY                       8                                                                                                                                                       
+OIL_GRADE                   3                                                                                                                                                       
+STORAGE_TANK                6                                                                                                                                                       
+WORKSHOP                   12                                                                                                                                                       
+BUYER                       6                                                                                                                                                       
+COLLECTION_TRIP            10                                                                                                                                                       
+COLLECTION_REQUEST         22                                                                                                                                                       
+COLLECTION_VOUCHER         17                                                                                                                                                       
+VOUCHER_ITEM               33                                                                                                                                                       
+SALES_INVOICE               8                                                                                                                                                       
+SALES_ITEM                 18                                                                                                                                                       
+
+12 rows selected.
+
+
+TANK GRAD G DESCRIPTION                                                                                          CURRENT_VOLUME MAX_CAPACITY   FILL_PCT                             
+---- ---- - ---------------------------------------------------------------------------------------------------- -------------- ------------ ----------                             
+T1   G01  A Clean used synthetic or mineral engine oil                                                                     2200         8000       27.5                             
+T2   G01  A Clean used synthetic or mineral engine oil                                                                     1050         6000       17.5                             
+T3   G02  B Used gearbox and hydraulic oil                                                                                 1200         5000         24                             
+T4   G02  B Used gearbox and hydraulic oil                                                                                 1000         5000         20                             
+T5   G03  C Mixed or slightly contaminated used oil                                                                         700         4000       17.5                             
+T6   G03  C Mixed or slightly contaminated used oil                                                                         500         4000       12.5                             
+
+6 rows selected.
+
+
+Savepoint created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+WORKSHOP SHOP_NAME                                                                                            REQUEST_ID LOGGED_B TRIP_ID    REQUEST_STATUS                         
+-------- ---------------------------------------------------------------------------------------------------- ---------- -------- ---------- ---------------                        
+WS013    Maran Express Motor Works                                                                            RQ0023     ST004               Pending                                
+
+
+1 row updated.
+
+
+REQUEST_ID WORKSHOP TRIP_ID    REQUEST_STATUS                                                                                                                                       
+---------- -------- ---------- ---------------                                                                                                                                      
+RQ0023     WS013    TR0010     Assigned                                                                                                                                             
+
+
+1 row updated.
+
+
+GRAD G CURRENT_BUY_RATE CURRENT_SELL_RATE                                                                                                                                           
+---- - ---------------- -----------------                                                                                                                                           
+G01  A             1.85              2.65                                                                                                                                           
+
+
+COLLECTIO GRAD HISTORICAL_PAID_RATE                                                                                                                                                 
+--------- ---- --------------------                                                                                                                                                 
+05-OCT-26 G01                   1.7                                                                                                                                                 
+12-OCT-26 G01                   1.7                                                                                                                                                 
+20-OCT-26 G01                   1.7                                                                                                                                                 
+04-NOV-26 G01                   1.8                                                                                                                                                 
+11-NOV-26 G01                   1.8                                                                                                                                                 
+19-NOV-26 G01                   1.8                                                                                                                                                 
+03-DEC-26 G01                   1.8                                                                                                                                                 
+10-DEC-26 G01                   1.8                                                                                                                                                 
+18-DEC-26 G01                   1.8                                                                                                                                                 
+
+9 rows selected.
+
+
+INVOICE_ID INVOICE_TOTAL AMOUNT_PAID BALANCE_DUE PAYMENT_STATUS                                                                                                                     
+---------- ------------- ----------- ----------- ---------------                                                                                                                    
+SI0005              2380        1500         880 Partially Paid                                                                                                                     
+
+
+1 row updated.
+
+
+INVOICE_ID INVOICE_TOTAL AMOUNT_PAID BALANCE_DUE PAYMENT_STATUS                                                                                                                     
+---------- ------------- ----------- ----------- ---------------                                                                                                                    
+SI0005              2380        2380           0 Paid                                                                                                                               
+
+
+1 row updated.
+
+
+LORRY_ID PLATE_NO   CAPACITY_LITERS LORRY_STATUS                                                                                                                                    
+-------- ---------- --------------- ---------------                                                                                                                                 
+LR08     CBR 6720              5000 Available                                                                                                                                       
+
+
+1 row deleted.
+
+
+1 row deleted.
+
+
+REMAINING_WS013_ROWS                                                                                                                                                                
+--------------------                                                                                                                                                                
+                   0                                                                                                                                                                
+
+
+Rollback complete.
+
+
+WORKSHOP SHOP_NAME                                                                                            VOUCHER_ID COLLECT_DA G TANK VOLUME_LITERS UNIT_BUY_PRICE             
+-------- ---------------------------------------------------------------------------------------------------- ---------- ---------- - ---- ------------- --------------             
+LINE_TOTAL_RM PAYME                                                                                                                                                                 
+------------- -----                                                                                                                                                                 
+WS001    Kuantan Jaya Auto Services                                                                           CV0001     2026-10-05 A T1             800            1.7             
+         1360 Cash                                                                                                                                                                  
+                                                                                                                                                                                    
+WS001    Kuantan Jaya Auto Services                                                                           CV0001     2026-10-05 B T3             400           1.25             
+          500 Cash                                                                                                                                                                  
+                                                                                                                                                                                    
+WS001    Kuantan Jaya Auto Services                                                                           CV0007     2026-11-04 A T1            1400            1.8             
+         2520 Cash                                                                                                                                                                  
+                                                                                                                                                                                    
+WS001    Kuantan Jaya Auto Services                                                                           CV0007     2026-11-04 B T3             600            1.3             
+          780 Cash                                                                                                                                                                  
+                                                                                                                                                                                    
+WS001    Kuantan Jaya Auto Services                                                                           CV0015     2026-12-10 A T1            2200            1.8             
+         3960 QR                                                                                                                                                                    
+                                                                                                                                                                                    
+WS001    Kuantan Jaya Auto Services                                                                           CV0015     2026-12-10 B T4            1100            1.3             
+         1430 QR                                                                                                                                                                    
+                                                                                                                                                                                    
+
+6 rows selected.
+
+
+STAFF_ID DRIVER_NAME                                                                                          TRIP_ID    PLATE_NO   COLLECT_DA                                      
+-------- ---------------------------------------------------------------------------------------------------- ---------- ---------- ----------                                      
+SHOP_NAME                                                                                            VOUCHER_ID TOTAL_LITERS VOUCHER_TOTAL_RM                                       
+---------------------------------------------------------------------------------------------------- ---------- ------------ ----------------                                       
+ST007    Mohd Hafiz bin Ismail                                                                                TR0001     CBB 4128   2026-10-05                                      
+Kuantan Jaya Auto Services                                                                           CV0001             1200             1860                                       
+                                                                                                                                                                                    
+ST007    Mohd Hafiz bin Ismail                                                                                TR0001     CBB 4128   2026-10-05                                      
+Indera Mahkota Motor Works                                                                           CV0002              500              850                                       
+                                                                                                                                                                                    
+ST007    Mohd Hafiz bin Ismail                                                                                TR0007     CBF 2051   2026-12-03                                      
+Indera Mahkota Motor Works                                                                           CV0013             2400             3560                                       
+                                                                                                                                                                                    
+ST007    Mohd Hafiz bin Ismail                                                                                TR0007     CBF 2051   2026-12-03                                      
+Raub Valley Mechanical Works                                                                         CV0014             1600           1787.5                                       
+                                                                                                                                                                                    
+
+
+VOUCHER_ID COLLECT_DA SHOP_NAME                                                                                            PAYME PAYMENT_REF                    GRADE_LINES         
+---------- ---------- ---------------------------------------------------------------------------------------------------- ----- ------------------------------ -----------         
+TOTAL_LITERS VOUCHER_TOTAL_RM                                                                                                                                                       
+------------ ----------------                                                                                                                                                       
+CV0007     2026-11-04 Kuantan Jaya Auto Services                                                                           Cash  -                                        2         
+        2000             3300                                                                                                                                                       
+                                                                                                                                                                                    
+CV0008     2026-11-04 Gambang Highway Service Centre                                                                       QR    DNQR-20261104-5520                       2         
+        2000             2745                                                                                                                                                       
+                                                                                                                                                                                    
+CV0009     2026-11-11 Bentong Highland Auto Garage                                                                         Cash  -                                        2         
+        1700             2395                                                                                                                                                       
+                                                                                                                                                                                    
+CV0010     2026-11-11 Mentakab Star Motor Enterprise                                                                       Cash  -                                        1         
+         800             1040                                                                                                                                                       
+                                                                                                                                                                                    
+CV0011     2026-11-19 Gebeng Heavy Vehicle Workshop                                                                        QR    DNQR-20261119-7192                       2         
+        2800             4540                                                                                                                                                       
+                                                                                                                                                                                    
+CV0012     2026-11-19 Beserah Coastal Auto Sdn. Bhd.                                                                       Cash  -                                        3         
+        2800             4020                                                                                                                                                       
+                                                                                                                                                                                    
+
+6 rows selected.
+
+
+G VOUCHER_ID COLLECT_DA SHOP_NAME                                                                                            TANK VOLUME_LITERS UNIT_BUY_PRICE LINE_TOTAL_RM        
+- ---------- ---------- ---------------------------------------------------------------------------------------------------- ---- ------------- -------------- -------------        
+A CV0001     2026-10-05 Kuantan Jaya Auto Services                                                                           T1             800            1.7          1360        
+A CV0002     2026-10-05 Indera Mahkota Motor Works                                                                           T1             500            1.7           850        
+A CV0003     2026-10-12 Gebeng Heavy Vehicle Workshop                                                                        T2            1200            1.7          2040        
+A CV0005     2026-10-20 Temerloh Maju Workshop Sdn. Bhd.                                                                     T1            1100            1.7          1870        
+A CV0006     2026-10-20 Pekan Diraja Auto Repair                                                                             T2             950            1.7          1615        
+A CV0007     2026-11-04 Kuantan Jaya Auto Services                                                                           T1            1400            1.8          2520        
+A CV0008     2026-11-04 Gambang Highway Service Centre                                                                       T2            1100            1.8          1980        
+A CV0009     2026-11-11 Bentong Highland Auto Garage                                                                         T1            1000            1.8          1800        
+A CV0011     2026-11-19 Gebeng Heavy Vehicle Workshop                                                                        T1            1800            1.8          3240        
+A CV0012     2026-11-19 Beserah Coastal Auto Sdn. Bhd.                                                                       T2            1300            1.8          2340        
+A CV0013     2026-12-03 Indera Mahkota Motor Works                                                                           T1            1600            1.8          2880        
+A CV0015     2026-12-10 Kuantan Jaya Auto Services                                                                           T1            2200            1.8          3960        
+A CV0016     2026-12-10 Temerloh Maju Workshop Sdn. Bhd.                                                                     T2            1900            1.8          3420        
+A CV0017     2026-12-18 Semambu Speed Auto Care                                                                              T1             600            1.8          1080        
+
+14 rows selected.
+
+
+INVOICE_ID COMPANY_NAME                                                                                         INV_DATE   DUE_DATE   SOLD_LITERS INVOICE_TOTAL_RM    PAID_RM       
+---------- ---------------------------------------------------------------------------------------------------- ---------- ---------- ----------- ---------------- ----------       
+BALANCE_RM PAYMENT_STATUS                                                                                                                                                           
+---------- ---------------                                                                                                                                                          
+SI0001     EcoLube Refining Sdn. Bhd.                                                                           2026-10-24 2026-11-23        3000             6950       6950       
+         0 Paid                                                                                                                                                                     
+                                                                                                                                                                                    
+SI0006     Kuantan BioFuel Resources Sdn. Bhd.                                                                  2026-12-08 2026-12-22        3600             8640       4000       
+      4640 Partially Paid                                                                                                                                                           
+                                                                                                                                                                                    
+SI0007     EcoLube Refining Sdn. Bhd.                                                                           2026-12-14 2027-01-13        2800             6620          0       
+      6620 Unpaid                                                                                                                                                                   
+                                                                                                                                                                                    
+
+
+REQUEST_STATUS  REQUEST_COUNT                                                                                                                                                       
+--------------- -------------                                                                                                                                                       
+Completed                  17                                                                                                                                                       
+Assigned                    2                                                                                                                                                       
+Pending                     2                                                                                                                                                       
+Cancelled                   1                                                                                                                                                       
+
+
+REQUEST_ID REQ_DATE   SHOP_NAME                                                                                                                                                     
+---------- ---------- ----------------------------------------------------------------------------------------------------                                                          
+LOGGED_BY_ADMIN                                                                                      TRIP_ID    REQUEST_STATUS                                                      
+---------------------------------------------------------------------------------------------------- ---------- ---------------                                                     
+RQ0021     2026-12-18 Gambang Highway Service Centre                                                                                                                                
+Siti Aisyah binti Hassan                                                                             Unassigned Pending                                                             
+                                                                                                                                                                                    
+RQ0022     2026-12-18 Bentong Highland Auto Garage                                                                                                                                  
+Tan Mei Ling                                                                                         Unassigned Pending                                                             
+                                                                                                                                                                                    
+RQ0019     2026-12-17 Pekan Diraja Auto Repair                                                                                                                                      
+Tan Mei Ling                                                                                         TR0009     Assigned                                                            
+                                                                                                                                                                                    
+RQ0020     2026-12-18 Jerantut Putra Auto Clinic                                                                                                                                    
+Kavitha a/p Subramaniam                                                                              TR0010     Assigned                                                            
+                                                                                                                                                                                    
+
+
+TRIP_ID    TRIP_DATE  DRIVER_NAME                                                                                          PLATE_NO   LORRY_STATUS    TRIP_STATUS     ASSIGNED_REQS 
+---------- ---------- ---------------------------------------------------------------------------------------------------- ---------- --------------- --------------- ------------- 
+COMPLETED_VCHS COLLECTED_LITERS                                                                                                                                                     
+-------------- ----------------                                                                                                                                                     
+TR0001     2026-10-05 Mohd Hafiz bin Ismail                                                                                CBB 4128   Available       Completed                   2 
+             2             1700                                                                                                                                                     
+                                                                                                                                                                                    
+TR0002     2026-10-12 Wong Jun Hao                                                                                         CBD 7390   Available       Completed                   2 
+             2             3200                                                                                                                                                     
+                                                                                                                                                                                    
+TR0003     2026-10-20 Khairul Nizam bin Omar                                                                               CBF 2051   Available       Completed                   2 
+             2             3550                                                                                                                                                     
+                                                                                                                                                                                    
+TR0004     2026-11-04 Rajesh a/l Krishnan                                                                                  CBH 8814   Available       Completed                   2 
+             2             4000                                                                                                                                                     
+                                                                                                                                                                                    
+TR0005     2026-11-11 Amirul Hakim bin Yusof                                                                               CBB 4128   Available       Completed                   2 
+             2             2500                                                                                                                                                     
+                                                                                                                                                                                    
+TR0006     2026-11-19 Lee Chee Seng                                                                                        CBP 1147   Available       Completed                   2 
+             2             5600                                                                                                                                                     
+                                                                                                                                                                                    
+TR0007     2026-12-03 Mohd Hafiz bin Ismail                                                                                CBF 2051   Available       Completed                   3 
+             2             4000                                                                                                                                                     
+                                                                                                                                                                                    
+TR0008     2026-12-10 Wong Jun Hao                                                                                         CBH 8814   Available       Completed                   2 
+             2             6050                                                                                                                                                     
+                                                                                                                                                                                    
+TR0009     2026-12-18 Rajesh a/l Krishnan                                                                                  CBK 3362   On Trip         In Progress                 2 
+             1              900                                                                                                                                                     
+                                                                                                                                                                                    
+TR0010     2026-12-19 Amirul Hakim bin Yusof                                                                               CBM 5904   Available       Scheduled                   1 
+             0                0                                                                                                                                                     
+                                                                                                                                                                                    
+
+10 rows selected.
+
+
+TRIP_ID    TRIP_DATE  DRIVER_NAME                                                                                          TRIP_STATUS       FLOAT_RM CASH_PAID_RM QR_PAID_RM       
+---------- ---------- ---------------------------------------------------------------------------------------------------- --------------- ---------- ------------ ----------       
+REM_FLOAT_RM FLOAT_FLAG                                                                                                                                                             
+------------ --------------                                                                                                                                                         
+TR0001     2026-10-05 Mohd Hafiz bin Ismail                                                                                Completed             3000         2710          0       
+         290 Normal Cash                                                                                                                                                            
+                                                                                                                                                                                    
+TR0002     2026-10-12 Wong Jun Hao                                                                                         Completed             2500         1525       2520       
+         975 Normal Cash                                                                                                                                                            
+                                                                                                                                                                                    
+TR0003     2026-10-20 Khairul Nizam bin Omar                                                                               Completed             3500         2745       2255       
+         755 Normal Cash                                                                                                                                                            
+                                                                                                                                                                                    
+TR0004     2026-11-04 Rajesh a/l Krishnan                                                                                  Completed             4000         3300       2745       
+         700 Above Avg Cash                                                                                                                                                         
+                                                                                                                                                                                    
+TR0005     2026-11-11 Amirul Hakim bin Yusof                                                                               Completed             3500         3435          0       
+          65 Above Avg Cash                                                                                                                                                         
+                                                                                                                                                                                    
+TR0006     2026-11-19 Lee Chee Seng                                                                                        Completed             4500         4020       4540       
+         480 Above Avg Cash                                                                                                                                                         
+                                                                                                                                                                                    
+TR0007     2026-12-03 Mohd Hafiz bin Ismail                                                                                Completed             4000         3560     1787.5       
+         440 Above Avg Cash                                                                                                                                                         
+                                                                                                                                                                                    
+TR0008     2026-12-10 Wong Jun Hao                                                                                         Completed             5000         4525       5390       
+         475 Above Avg Cash                                                                                                                                                         
+                                                                                                                                                                                    
+TR0009     2026-12-18 Rajesh a/l Krishnan                                                                                  In Progress           3000         1470          0       
+        1530 Normal Cash                                                                                                                                                            
+                                                                                                                                                                                    
+TR0010     2026-12-19 Amirul Hakim bin Yusof                                                                               Scheduled             2500            0          0       
+        2500 Normal Cash                                                                                                                                                            
+                                                                                                                                                                                    
+
+10 rows selected.
+
+
+TANK G  CURRENT_L  MAX_CAP_L FREE_CAP_L   FILL_PCT STOCK_ALE                                                                                                                        
+---- - ---------- ---------- ---------- ---------- ---------                                                                                                                        
+T1   A       2200       8000       5800       27.5 Normal                                                                                                                           
+T2   A       1050       6000       4950       17.5 Low Stock                                                                                                                        
+T3   B       1200       5000       3800         24 Normal                                                                                                                           
+T4   B       1000       5000       4000         20 Low Stock                                                                                                                        
+T5   C        700       4000       3300       17.5 Low Stock                                                                                                                        
+T6   C        500       4000       3500       12.5 Low Stock                                                                                                                        
+
+6 rows selected.
+
+
+INVOICE_ID COMPANY_NAME                                                                                         INV_DATE   DUE_DATE   INV_TOTAL_RM    PAID_RM BAL_DUE_RM            
+---------- ---------------------------------------------------------------------------------------------------- ---------- ---------- ------------ ---------- ----------            
+PAYMENT_STATUS  OVERDUE_FLA                                                                                                                                                         
+--------------- -----------                                                                                                                                                         
+SI0008     Pahang Green Petrochem Sdn. Bhd.                                                                     2026-12-16 2026-12-30         4730          0       4730            
+Unpaid          Within Term                                                                                                                                                         
+                                                                                                                                                                                    
+SI0007     EcoLube Refining Sdn. Bhd.                                                                           2026-12-14 2027-01-13         6620          0       6620            
+Unpaid          Within Term                                                                                                                                                         
+                                                                                                                                                                                    
+SI0006     Kuantan BioFuel Resources Sdn. Bhd.                                                                  2026-12-08 2026-12-22         8640       4000       4640            
+Partially Paid  Within Term                                                                                                                                                         
+                                                                                                                                                                                    
+SI0005     Nusantara Re-Refinery Sdn. Bhd.                                                                      2026-11-27 2026-12-27         2380       1500        880            
+Partially Paid  Within Term                                                                                                                                                         
+                                                                                                                                                                                    
+SI0002     Pahang Green Petrochem Sdn. Bhd.                                                                     2026-10-28 2026-11-11         6525       6525          0            
+Paid            Settled                                                                                                                                                             
+                                                                                                                                                                                    
+SI0001     EcoLube Refining Sdn. Bhd.                                                                           2026-10-24 2026-11-23         6950       6950          0            
+Paid            Settled                                                                                                                                                             
+                                                                                                                                                                                    
+SI0004     Gebeng Industrial Recycling Sdn. Bhd.                                                                2026-11-22 2026-12-06         7540       7540          0            
+Paid            Settled                                                                                                                                                             
+                                                                                                                                                                                    
+SI0003     Pantai Timur Oil Recovery Sdn. Bhd.                                                                  2026-11-15 2026-12-15         9560       9560          0            
+Paid            Settled                                                                                                                                                             
+                                                                                                                                                                                    
+
+8 rows selected.
+
+
+REPORT_   VOUCHERS   BOUGHT_L PAYOUTS_RM   INVOICES     SOLD_L   SALES_RM NET_CASH_DIFF_RM MARGIN_PCT                                                                               
+------- ---------- ---------- ---------- ---------- ---------- ---------- ---------------- ----------                                                                               
+2026-10          6       8450      11755          2       6300      13475             1720      12.76                                                                               
+2026-11          6      12100      18040          3       8900      19480             1440       7.39                                                                               
+2026-12          5      10950    16732.5          3       8750      19990           3257.5       16.3                                                                               
+
+
+   RANK_NO WORKSHOP SHOP_NAME                                                                                               PICKUPS TOTAL_LITERS TOTAL_PAID_RM  SHARE_PCT           
+---------- -------- ---------------------------------------------------------------------------------------------------- ---------- ------------ ------------- ----------           
+         1 WS001    Kuantan Jaya Auto Services                                                                                    3         6500         10550      20.63           
+         2 WS003    Gebeng Heavy Vehicle Workshop                                                                                 2         4600          7060       14.6           
+         3 WS005    Temerloh Maju Workshop Sdn. Bhd.                                                                              2         4550          7270      14.44           
+         4 WS002    Indera Mahkota Motor Works                                                                                    2         2900          4410       9.21           
+         5 WS010    Beserah Coastal Auto Sdn. Bhd.                                                                                1         2800          4020       8.89           
+         6 WS004    Semambu Speed Auto Care                                                                                       2         2300          2995        7.3           
+         7 WS007    Gambang Highway Service Centre                                                                                1         2000          2745       6.35           
+         8 WS006    Pekan Diraja Auto Repair                                                                                      1         1750          2255       5.56           
+         9 WS008    Bentong Highland Auto Garage                                                                                  1         1700          2395        5.4           
+        10 WS011    Raub Valley Mechanical Works                                                                                  1         1600        1787.5       5.08           
+
+10 rows selected.
+
+
+STAFF_ID DRIVER_NAME                                                                                          COMPLETED_TRIPS VOUCHERS_ISSUED TOTAL_LITERS TOTAL_PAYOUT_RM          
+-------- ---------------------------------------------------------------------------------------------------- --------------- --------------- ------------ ---------------          
+PERFORMANCE_T                                                                                                                                                                       
+-------------                                                                                                                                                                       
+ST008    Wong Jun Hao                                                                                                       2               4         9250           13960          
+Above Average                                                                                                                                                                       
+                                                                                                                                                                                    
+ST007    Mohd Hafiz bin Ismail                                                                                              2               4         5700          8057.5          
+Above Average                                                                                                                                                                       
+                                                                                                                                                                                    
+ST011    Lee Chee Seng                                                                                                      1               2         5600            8560          
+Above Average                                                                                                                                                                       
+                                                                                                                                                                                    
+ST009    Rajesh a/l Krishnan                                                                                                1               3         4900            7515          
+Below Average                                                                                                                                                                       
+                                                                                                                                                                                    
+ST012    Khairul Nizam bin Omar                                                                                             1               2         3550            5000          
+Below Average                                                                                                                                                                       
+                                                                                                                                                                                    
+ST010    Amirul Hakim bin Yusof                                                                                             1               2         2500            3435          
+Below Average                                                                                                                                                                       
+                                                                                                                                                                                    
+
+6 rows selected.
+
+
+GRAD G DESCRIPTION                                                                                               TANKS    STOCK_L TOTAL_CAP_L GRADE_FILL_PCT EST_SALE_VALUE_RM      
+---- - ---------------------------------------------------------------------------------------------------- ---------- ---------- ----------- -------------- -----------------      
+G01  A Clean used synthetic or mineral engine oil                                                                    2       3250       14000          23.21              8450      
+G02  B Used gearbox and hydraulic oil                                                                                2       2200       10000             22              4400      
+G03  C Mixed or slightly contaminated used oil                                                                       2       1200        8000             15              1680      
+
+
+Savepoint created.
+
+Enter value for br17: @C:\PROJECTS\WIA2001DB\sql\apex\08_apex_show_all_tables.sql
+old  58:         DBMS_OUTPUT.PUT_LINE('[PASS] T01 - Inbound Voucher + Trip Completion Auto-Unload (BR10 & BR17)');
+new  58:         DBMS_OUTPUT.PUT_LINE('[PASS] T01 - Inbound Voucher + Trip Completion Auto-Unload (BR10 @C:\PROJECTS\WIA2001DB\sql\apex\08_apex_show_all_tables.sql)');
+Enter value for auto: SPOOL OFF
+Enter value for br21: EXIT;
+old  79:         DBMS_OUTPUT.PUT_LINE('[PASS] T02 - Invoice Auto Due_Date (+14d) & Auto Tank Deduction (BR17 & BR21)');
+new  79:         DBMS_OUTPUT.PUT_LINE('[PASS] T02 - Invoice Auto Due_Date (+14d) SPOOL OFF Tank Deduction (BR17 EXIT;)');
+================================================================================                                                                                                    
+RO TRADING SDN. BHD. - ORACLE 11g XE SYSTEM VERIFICATION SUITE (T01 - T16)                                                                                                          
+================================================================================                                                                                                    
+[PASS] T01 - Inbound Voucher + Trip Completion Auto-Unload (BR10 @C:\PROJECTS\WIA2001DB\sql\apex\08_apex_show_all_tables.sql)                                                       
+RQ0019 -> Completed; Tank T1 increased from 2200 L to 3200 L (+1000 L).                                                                                                             
+[PASS] T02 - Invoice Auto Due_Date (+14d) SPOOL OFF Tank Deduction (BR17 EXIT;)                                                                                                     
+SI0009 Due_Date=2027-01-01; Tank T1 deducted from 2200 L to 1700 L.                                                                                                                 
+[PASS] T03 - Payment_Status Auto-Sync: Unpaid -> Partially Paid -> Paid (BR22)                                                                                                      
+[PASS] T04 - Exact Inventory Reconciliation Across All 6 Storage Tanks (0 discrepancies)                                                                                            
+[PASS] T05 - Duplicate Staff IC_No rejected (BR2 / UK_STAFF_IC)                                                                                                                     
+Rejected as expected: ORA-00001: unique constraint (RO_TRADING.UK_STAFF_IC) violated                                                                                                
+[PASS] T06a - Second Operations Manager rejected (BR1 / UQ_STAFF_SINGLE_MANAGER)                                                                                                    
+Rejected as expected: ORA-00001: unique constraint (RO_TRADING.UQ_STAFF_SINGLE_MANAGER) violated                                                                                    
+[PASS] T06b - Non-manager without Supervisor_ID rejected (BR1 / CK_STAFF_SUPERVISOR)                                                                                                
+Rejected as expected: ORA-02290: check constraint (RO_TRADING.CK_STAFF_SUPERVISOR) violated                                                                                         
+[PASS] T07 - Driver without GDL_Expiry_Date rejected (Section 5.4 / CK_STAFF_DRIVER_GDL)                                                                                            
+Rejected as expected: ORA-02290: check constraint (RO_TRADING.CK_STAFF_DRIVER_GDL) violated                                                                                         
+[PASS] T08 - Sell rate <= Buy rate rejected (BR14 / CK_GRADE_MARGIN)                                                                                                                
+Rejected as expected: ORA-02290: check constraint (RO_TRADING.CK_GRADE_MARGIN) violated                                                                                             
+[PASS] T09a - Pending request linked to a Trip_ID rejected (BR9 / CK_REQ_TRIP_RULE)                                                                                                 
+Rejected as expected: ORA-02290: check constraint (RO_TRADING.CK_REQ_TRIP_RULE) violated                                                                                            
+[PASS] T09b - QR voucher without Payment_Ref rejected (BR12 / CK_VCH_QR_REF)                                                                                                        
+Rejected as expected: ORA-02290: check constraint (RO_TRADING.CK_VCH_QR_REF) violated                                                                                               
+[PASS] T10 - Deleting parent WORKSHOP with requests rejected (Referential Integrity / FK)                                                                                           
+Rejected as expected: ORA-02292: integrity constraint (RO_TRADING.FK_REQ_WORKSHOP) violated - child record found                                                                    
+[PASS] T11a - Dispatching driver ST012 with expired GDL rejected (BR4 / TRG_TRIP_VALIDATE)                                                                                          
+Rejected as expected: ORA-20002: BR4 Violation: Driver ST012 GDL expired on 2026-10-31 (before trip date).
+ORA-06512: at "RO_TRADING.TRG_TRIP_VALIDATE", line 18
+ORA-04088: error   
+during execution of trigger 'RO_TRADING.TRG_TRIP_VALIDATE'                                                                                                                          
+[PASS] T11b - Dispatching Maintenance lorry LR08 rejected (BR4 / TRG_TRIP_VALIDATE)                                                                                                 
+Rejected as expected: ORA-20003: BR4 Violation: Lorry LR08 is in Maintenance and cannot be dispatched.
+ORA-06512: at "RO_TRADING.TRG_TRIP_VALIDATE", line 31
+ORA-04088: error during
+execution of trigger 'RO_TRADING.TRG_TRIP_VALIDATE'                                                                                                                                 
+[PASS] T12a - Non-Admin (Driver ST007) logging request rejected (BR8 / TRG_REQ_ADMIN_CHECK)                                                                                         
+Rejected as expected: ORA-20005: BR8 Violation: Staff ST007 has role Driver (must be Admin).
+ORA-06512: at "RO_TRADING.TRG_REQ_ADMIN_CHECK", line 10
+ORA-04088: error during        
+execution of trigger 'RO_TRADING.TRG_REQ_ADMIN_CHECK'                                                                                                                               
+[PASS] T12b - Non-Admin (Driver ST007) issuing invoice rejected (BR19 / TRG_INV_ADMIN_AND_DUE)                                                                                      
+Rejected as expected: ORA-20009: BR19 Violation: Staff ST007 has role Driver (must be Admin).
+ORA-06512: at "RO_TRADING.TRG_INV_ADMIN_AND_DUE", line 13
+ORA-04088: error during     
+execution of trigger 'RO_TRADING.TRG_INV_ADMIN_AND_DUE'                                                                                                                             
+[PASS] T13 - Voucher on Pending request RQ0021 rejected (BR10 / TRG_VCH_REQ_SYNC)                                                                                                   
+Rejected as expected: ORA-20006: BR10 Violation: Request RQ0021 is Pending (must be Assigned before issuing a voucher).
+ORA-06512: at "RO_TRADING.TRG_VCH_REQ_SYNC", line           
+10
+ORA-04088: error during execution of trigger 'RO_TRADING.TRG_VCH_REQ_SYNC'                                                                                                       
+[PASS] T14 - Grade mismatch (G03 into Grade A tank T1) rejected (BR16 / TRG_VI_GRADE_AND_FLOAT)                                                                                     
+Rejected as expected: ORA-20007: BR16 Violation: Tank T1 holds grade G01, cannot receive grade G03.
+ORA-06512: at "RO_TRADING.TRG_VI_GRADE_AND_FLOAT", line 16
+ORA-04088: error     
+during execution of trigger 'RO_TRADING.TRG_VI_GRADE_AND_FLOAT'                                                                                                                     
+[PASS] T15 - Cash payout exceeding Cash_Float_Given rejected (BR13 / TRG_VI_GRADE_AND_FLOAT)                                                                                        
+Rejected as expected: ORA-20008: BR13 Violation: Total cash payouts (RM 3,170.00) on trip TR0009 exceed Cash_Float_Given (RM 3,000.00).
+ORA-06512: at                               
+"RO_TRADING.TRG_VI_GRADE_AND_FLOAT", line 49
+ORA-04088: error during execution of trigger 'RO_TRADING.TRG_VI_GRADE_AND_FLOAT'                                                       
+[PASS] T16a - Overselling tank T6 stock (9999 L > 500 L) rejected (BR17 / TRG_SI_STOCK_AND_STATUS)                                                                                  
+Rejected as expected: ORA-20012: BR17 Violation: Sold_Liters (9999 L) exceeds available stock (500 L) in tank T6.
+ORA-06512: at "RO_TRADING.TRG_SI_STOCK_AND_STATUS", line          
+16
+ORA-04088: error during execution of trigger 'RO_TRADING.TRG_SI_STOCK_AND_STATUS'                                                                                                
+[PASS] T16b - Overpayment on SI0007 (RM 99999 > RM 6620) rejected (BR22 / TRG_INV_ADMIN_AND_DUE)                                                                                    
+Rejected as expected: ORA-20011: BR22 Violation: Amount_Paid (RM 99,999.00) exceeds invoice total (RM 6,620.00).
+ORA-06512: at "RO_TRADING.TRG_INV_ADMIN_AND_DUE", line             
+40
+ORA-04088: error during execution of trigger 'RO_TRADING.TRG_INV_ADMIN_AND_DUE'                                                                                                  
+================================================================================                                                                                                    
+VERIFICATION SUMMARY: 21 PASSED, 0 FAILED                                                                                                                                           
+================================================================================                                                                                                    
+
+PL/SQL procedure successfully completed.
+
+
+Rollback complete.
+

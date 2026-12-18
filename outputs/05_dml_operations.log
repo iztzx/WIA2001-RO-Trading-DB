@@ -1,0 +1,89 @@
+
+Savepoint created.
+
+=== DML 1 (INSERT): Register Workshop WS013 and Pending Request RQ0023 ===
+
+1 row created.
+
+
+1 row created.
+
+
+WORKSHOP SHOP_NAME                        REQUEST_ID LOGGED_B TRIP_ID    REQUEST_STATUS                                                                         
+-------- -------------------------------- ---------- -------- ---------- --------------                                                                         
+WS013    Maran Express Motor Works        RQ0023     ST004               Pending                                                                                
+
+=== DML 2 (UPDATE): Assign Pending Request RQ0023 to Scheduled Trip TR0010 ===
+
+1 row updated.
+
+
+REQUEST_ID WORKSHOP TRIP_ID    REQUEST_STATUS                                                                                                                   
+---------- -------- ---------- --------------                                                                                                                   
+RQ0023     WS013    TR0010     Assigned                                                                                                                         
+
+=== DML 3 (UPDATE): Update OIL_GRADE G01 Rates & Verify Historical Vouchers Unchanged ===
+
+1 row updated.
+
+
+GRAD G CURRENT_BUY_RATE CURRENT_SELL_RATE                                                                                                                       
+---- - ---------------- -----------------                                                                                                                       
+G01  A             1.85              2.65                                                                                                                       
+
+
+COLLECTIO GRAD HISTORICAL_PAID_RATE                                                                                                                             
+--------- ---- --------------------                                                                                                                             
+05-OCT-26 G01                   1.7                                                                                                                             
+12-OCT-26 G01                   1.7                                                                                                                             
+20-OCT-26 G01                   1.7                                                                                                                             
+04-NOV-26 G01                   1.8                                                                                                                             
+11-NOV-26 G01                   1.8                                                                                                                             
+19-NOV-26 G01                   1.8                                                                                                                             
+03-DEC-26 G01                   1.8                                                                                                                             
+10-DEC-26 G01                   1.8                                                                                                                             
+18-DEC-26 G01                   1.8                                                                                                                             
+
+9 rows selected.
+
+=== DML 4 (UPDATE): Settle Remaining Balance on SI0005 (Partially Paid -> Paid) ===
+[Before Payment Update]
+
+INVOICE_ID INVOICE_TOTAL AMOUNT_PAID BALANCE_DUE PAYMENT_STATUS                                                                                                 
+---------- ------------- ----------- ----------- ----------------                                                                                               
+SI0005              2380        1500         880 Partially Paid                                                                                                 
+
+
+1 row updated.
+
+[After Payment Update - trg_inv_admin_and_due auto-updated Payment_Status]
+
+INVOICE_ID INVOICE_TOTAL AMOUNT_PAID BALANCE_DUE PAYMENT_STATUS                                                                                                 
+---------- ------------- ----------- ----------- ----------------                                                                                               
+SI0005              2380        2380           0 Paid                                                                                                           
+
+=== DML 5 (UPDATE): Mark Lorry LR08 Available After Servicing ===
+
+1 row updated.
+
+
+LORRY_ID PLATE_NO   CAPACITY_LITERS LORRY_STATUS                                                                                                                
+-------- ---------- --------------- --------------                                                                                                              
+LR08     CBR 6720              5000 Available                                                                                                                   
+
+=== DML 6 (DELETE): Remove Test Request RQ0023 and Test Workshop WS013 ===
+
+1 row deleted.
+
+
+1 row deleted.
+
+
+REMAINING_WS013_ROWS                                                                                                                                            
+--------------------                                                                                                                                            
+                   0                                                                                                                                            
+
+
+Rollback complete.
+
+=== Rolled back temporary DML demo changes to preserve canonical seed baseline ===
